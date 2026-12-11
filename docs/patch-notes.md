@@ -46,3 +46,4 @@
 - patch 47 — kingfisher cesium — unit forge
 - patch 48 — kingfisher cesium — unit forge
 - patch 49 — kingfisher cesium — unit forge
+- patch 54 — kingfisher cesium — unit forge
